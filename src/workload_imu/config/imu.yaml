@@ -1,0 +1,11 @@
+workload_imu:
+  ros__parameters:
+    topic_prefix: "/imu"
+    topic_count: 4
+    publish_rate_hz: 200.0
+    target_bps: 0              # set to >0 to size payload topics automatically
+    msg_bytes: 0               # manual payload size when target_bps <= 0
+    overhead_bytes: 0
+    frame_id_prefix: "imu"
+    publish_payload: true      # false -> only IMU messages (no payload generator)
+    payload_topic_suffix: "payload"

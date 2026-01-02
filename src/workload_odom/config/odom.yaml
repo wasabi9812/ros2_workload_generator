@@ -1,0 +1,12 @@
+workload_odom:
+  ros__parameters:
+    topic_prefix: "/odom"
+    topic_count: 4
+    publish_rate_hz: 50.0
+    target_bps: 0              # set to >0 to size payload topics automatically
+    msg_bytes: 0               # manual payload size when target_bps <= 0
+    overhead_bytes: 0
+    frame_id_prefix: "odom"
+    child_frame_id_prefix: "base_link"
+    publish_payload: true
+    payload_topic_suffix: "payload"
