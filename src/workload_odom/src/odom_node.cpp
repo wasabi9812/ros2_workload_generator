@@ -87,7 +87,7 @@ private:
     topics_.resize(static_cast<std::size_t>(topic_count_));
 
     for (int i = 0; i < topic_count_; ++i) {
-      const std::string topic_name = topic_prefix_ + "/" + std::to_string(i);
+      const std::string topic_name = topic_prefix_ + "/t" + std::to_string(i);
       topics_[static_cast<std::size_t>(i)].odom_pub =
         create_publisher<nav_msgs::msg::Odometry>(topic_name, rclcpp::QoS{50});
       topics_[static_cast<std::size_t>(i)].odom_msg.header.frame_id =
