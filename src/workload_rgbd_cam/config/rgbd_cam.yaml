@@ -1,9 +1,9 @@
 workload_rgbd_cam:
   ros__parameters:
     topic_prefix: "/rgbd_cam"
-    topic_count: 2           # number of camera pairs
+    topic_count: 4           # number of camera pairs (8 streams total)
     publish_rate_hz: 30.0
-    target_bps: 120000000    # total for all color+depth streams
+    target_bps: 440000000    # 55 MB/s total across 8 streams (4 pairs x color+depth)
     msg_bytes: 150000        # used when target_bps <= 0
     overhead_bytes: 200
     width: 640

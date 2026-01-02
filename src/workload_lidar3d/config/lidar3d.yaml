@@ -1,9 +1,9 @@
 workload_lidar3d:
   ros__parameters:
     topic_prefix: "/lidar3d"
-    topic_count: 8
-    publish_rate_hz: 10.0
-    target_bps: 80000000    # 80 Mbps total across all lidar topics
+    topic_count: 3
+    publish_rate_hz: 30.0
+    target_bps: 192000000   # 24 MB/s total across 3 lidar topics
     msg_bytes: 200000       # used when target_bps <= 0
     overhead_bytes: 200
     frame_id: "lidar"
